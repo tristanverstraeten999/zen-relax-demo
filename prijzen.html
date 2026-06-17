@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prijzen aan huis — Zen and Relax</title>
+<meta name="description" content="Prijzen voor voetverzorging, voetreflexologie, cupping en massage aan huis bij Zen and Relax. Enkel op afspraak, enkel huisbezoeken.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .page{padding:150px 7vw 30px;max-width:880px;margin:0 auto}
+  .phead{text-align:center;margin-bottom:56px}
+  .phead h1{font-size:clamp(40px,6.5vw,82px);color:var(--moss);margin:6px 0 22px}
+  .phead h1 em{font-style:italic;color:var(--sage-deep)}
+  .phead .lead{margin-inline:auto}
+  .pricelist{background:var(--paper-2);border:1px solid var(--line);border-radius:28px;padding:46px 46px 40px}
+  @media(max-width:600px){.pricelist{padding:30px 24px}}
+  .pitem{padding:22px 0;border-bottom:1px solid var(--line)}
+  .pitem:last-child{border-bottom:0}
+  .pitem .top{display:flex;align-items:baseline;gap:14px}
+  .pitem .nm{font-family:"Cormorant Garamond",serif;font-size:27px;color:var(--moss)}
+  .pitem .leader{flex:1;border-bottom:1.5px dotted var(--line-2);transform:translateY(-5px);min-width:20px}
+  .pitem .pr{font-family:"Cormorant Garamond",serif;font-size:24px;color:var(--sage-deep);white-space:nowrap;font-weight:600}
+  .pitem .desc{color:var(--muted);font-size:14.5px;margin-top:4px;max-width:560px}
+  .pitem .dual{display:flex;gap:26px;margin-top:6px}
+  .pitem .dual span{font-family:"Mulish";font-size:14px;color:var(--ink)}
+  .pitem .dual b{font-family:"Cormorant Garamond";font-size:20px;color:var(--sage-deep)}
+  .pnotes{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:680px){.pnotes{grid-template-columns:1fr}}
+  .pnote{background:var(--paper-2);border:1px solid var(--line);border-radius:18px;padding:20px;text-align:center}
+  .pnote .ic{font-size:24px;margin-bottom:8px}
+  .pnote h4{font-family:"Cormorant Garamond",serif;font-size:19px;color:var(--moss);margin-bottom:4px}
+  .pnote p{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="blobs"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+
+<nav class="nav">
+  <a href="index.html" class="brand">Zen <span class="leaf">&amp;</span> Relax</a>
+  <div class="links">
+    <a href="index.html" class="lnk" data-i18n="nav.home">Home</a>
+    <a href="soorten.html" class="lnk" data-i18n="nav.soorten">Soorten</a>
+    <a href="prijzen.html" class="lnk active" data-i18n="nav.prijzen">Prijzen aan huis</a>
+    <a href="afspraak.html" class="lnk" data-i18n="nav.afspraak">Afspraak</a>
+    <a href="bio.html" class="lnk" data-i18n="nav.bio">Bio</a>
+    <a href="workshops.html" class="lnk" data-i18n="nav.workshops">Workshops</a>
+  </div>
+</nav>
+
+<main class="shell page">
+  <header class="phead">
+    <div class="eyebrow rv" data-i18n="prijzen.eye">Prijzen aan huis</div>
+    <h1 class="rv" data-i18n="prijzen.h1">Eerlijke prijzen,<br><em>bij jou thuis</em></h1>
+    <p class="lead rv" data-i18n="prijzen.lead">Geen verplaatsing, geen wachtzaal — ik kom naar jou. Enkel op afspraak.</p>
+  </header>
+
+  <div class="pricelist rv">
+    <div class="pitem">
+      <div class="top"><span class="nm" data-i18n="prijzen.i1">Gespecialiseerde voetverzorging</span><span class="leader"></span><span class="pr">€45</span></div>
+      <div class="desc" data-i18n="prijzen.i1.d">Medische pedicure · 45 min</div>
+    </div>
+    <div class="pitem">
+      <div class="top"><span class="nm" data-i18n="prijzen.i2">Kleine behandeling</span><span class="leader"></span><span class="pr">€30</span></div>
+      <div class="desc" data-i18n="prijzen.i2.d">Korte, gerichte behandeling · 15 min</div>
+    </div>
+    <div class="pitem">
+      <div class="top"><span class="nm" data-i18n="prijzen.i3">Voetreflexologie</span><span class="leader"></span></div>
+      <div class="dual"><span><b>€65</b> · 60 min</span><span><b>€95</b> · 90 min</span></div>
+    </div>
+    <div class="pitem">
+      <div class="top"><span class="nm" data-i18n="prijzen.i4">Cupping therapy</span><span class="leader"></span></div>
+      <div class="dual"><span><b>€65</b> · 60 min</span><span><b>€95</b> · 90 min</span></div>
+    </div>
+    <div class="pitem">
+      <div class="top"><span class="nm" data-i18n="prijzen.i5">Relax massage</span><span class="leader"></span></div>
+      <div class="dual"><span><b>€65</b> · 60 min</span><span><b>€95</b> · 90 min</span></div>
+    </div>
+    <div class="pitem">
+      <div class="top"><span class="nm" data-i18n="prijzen.i6">Ingegroeide nagel</span><span class="leader"></span><span class="pr" data-i18n="prijzen.i6.pr">vanaf €25</span></div>
+      <div class="desc" data-i18n="prijzen.i6.d">Specialisatie (ungius incarnatus) · prijs incl. materiaal, op maat</div>
+    </div>
+
+    <div class="pnotes">
+      <div class="pnote"><div class="ic">🗓️</div><h4 data-i18n="prijzen.n1.t">Enkel op afspraak</h4><p data-i18n="prijzen.n1.p">Uitsluitend huisbezoeken, op een moment dat jou past.</p></div>
+      <div class="pnote"><div class="ic">↩️</div><h4 data-i18n="prijzen.n2.t">Annuleren</h4><p data-i18n="prijzen.n2.p">Kosteloos tot 24u voor de afspraak.</p></div>
+      <div class="pnote"><div class="ic">🎄</div><h4 data-i18n="prijzen.n3.t">Feestdagen</h4><p data-i18n="prijzen.n3.p">Ook open — behalve 24–25/12 &amp; 31/12–01/01.</p></div>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:40px" class="rv"><a href="afspraak.html" class="btn btn-sage" data-i18n="cta.afspraak">Maak een afspraak →</a></div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="fb">Zen <span class="leaf">&amp;</span> Relax</div>
+    <div class="fmeta"><span data-i18n="footer.tag">Battesti Henri · enkel op afspraak, huisbezoeken in Vlaams-Brabant</span><br><a href="mailto:info@battesti.eu">info@battesti.eu</a> · <a href="tel:+32477507341">+32 477 50 73 41</a></div>
+  </div>
+</footer>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

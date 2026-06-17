@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afspraak & weekroute — Zen and Relax</title>
+<meta name="description" content="Maak een afspraak bij Zen and Relax. Bekijk waar de mobiele praktijk elke dag van de week is in Vlaams-Brabant. Enkel op afspraak, enkel huisbezoeken.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .page{padding:150px 7vw 30px;max-width:1180px;margin:0 auto}
+  .phead{max-width:680px;margin-bottom:54px}
+  .phead h1{font-size:clamp(40px,6.5vw,82px);color:var(--moss);margin:6px 0 22px}
+  .phead h1 em{font-style:italic;color:var(--sage-deep)}
+  .cgrid{display:grid;grid-template-columns:.92fr 1.08fr;gap:54px;align-items:start}
+  @media(max-width:880px){.cgrid{grid-template-columns:1fr;gap:40px}}
+  .ccard{background:var(--paper-2);border:1px solid var(--line);border-radius:28px;padding:36px}
+  .crow{display:flex;gap:15px;align-items:flex-start;padding:15px 0;border-bottom:1px solid var(--line)}
+  .crow:last-of-type{border-bottom:0}
+  .crow .ci{width:46px;height:46px;flex:none;border-radius:50%;background:var(--sage-soft);display:grid;place-items:center;font-size:19px}
+  .crow h4{font-family:"Mulish";font-weight:700;text-transform:uppercase;letter-spacing:1.4px;font-size:11px;color:var(--sage-deep);margin-bottom:3px}
+  .crow p{color:var(--moss);font-size:15.5px;line-height:1.5}
+  .crow a{color:var(--moss)}.crow a:hover{color:var(--sage-deep)}
+  .ccard .btn{margin-top:24px;width:100%;justify-content:center}
+  .route h2{font-size:clamp(28px,3.6vw,40px);color:var(--moss);margin-bottom:8px}
+  .route h2 em{font-style:italic;color:var(--sage-deep)}
+  .route .rnote{color:var(--muted);margin-bottom:22px}
+  .day{display:flex;gap:22px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .day .dname{font-family:"Cormorant Garamond",serif;font-size:25px;color:var(--sage-deep);width:120px;flex:none}
+  .day .dwhere{flex:1}
+  .day .dwhere .places{color:var(--moss);font-weight:600;font-size:15px}
+  .day .dwhere .dtime{color:var(--muted);font-size:13.5px;margin-top:2px}
+  @media(max-width:480px){.day{flex-direction:column;gap:3px}.day .dname{width:auto}}
+</style>
+</head>
+<body>
+<div class="blobs"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+
+<nav class="nav">
+  <a href="index.html" class="brand">Zen <span class="leaf">&amp;</span> Relax</a>
+  <div class="links">
+    <a href="index.html" class="lnk" data-i18n="nav.home">Home</a>
+    <a href="soorten.html" class="lnk" data-i18n="nav.soorten">Soorten</a>
+    <a href="prijzen.html" class="lnk" data-i18n="nav.prijzen">Prijzen aan huis</a>
+    <a href="afspraak.html" class="lnk active" data-i18n="nav.afspraak">Afspraak</a>
+    <a href="bio.html" class="lnk" data-i18n="nav.bio">Bio</a>
+    <a href="workshops.html" class="lnk" data-i18n="nav.workshops">Workshops</a>
+  </div>
+</nav>
+
+<main class="shell page">
+  <header class="phead">
+    <div class="eyebrow rv" data-i18n="afspraak.eye">Afspraak</div>
+    <h1 class="rv" data-i18n="afspraak.h1">Plan jouw <em>moment</em> van rust</h1>
+    <p class="lead rv" data-i18n="afspraak.lead">Enkel op afspraak, enkel huisbezoeken. Laat weten wat je nodig hebt en we vinden samen een moment dat past.</p>
+  </header>
+
+  <div class="cgrid">
+    <div class="ccard rv">
+      <div class="crow"><div class="ci">✉️</div><div><h4 data-i18n="afspraak.email">E-mail</h4><p><a href="mailto:info@battesti.eu">info@battesti.eu</a></p></div></div>
+      <div class="crow"><div class="ci">📞</div><div><h4 data-i18n="afspraak.tel">Telefoon</h4><p><a href="tel:+32477507341">+32 477 50 73 41</a></p></div></div>
+      <div class="crow"><div class="ci">🗓️</div><div><h4 data-i18n="afspraak.appt">Afspraken</h4><p data-i18n="afspraak.appt.p">Enkel op afspraak — persoonlijke aandacht, elk bezoek.</p></div></div>
+      <div class="crow"><div class="ci">🚐</div><div><h4 data-i18n="afspraak.home">Huisbezoeken</h4><p data-i18n="afspraak.home.p">Een volledig uitgeruste praktijk, bij jou thuis in Vlaams-Brabant.</p></div></div>
+      <a href="mailto:info@battesti.eu?subject=Afspraak%20-%20Zen%20and%20Relax" class="btn btn-sage" data-i18n="cta.afspraak">Maak een afspraak →</a>
+    </div>
+
+    <div class="route rv d1">
+      <h2 data-i18n="afspraak.route">Waar ik ben <em>deze week</em></h2>
+      <p class="rnote" data-i18n="afspraak.route.note">Een vaste weekroute door de regio. Val je net buiten het lijstje op jouw dag? Vraag het gerust — we vinden een oplossing.</p>
+      <div class="day"><div class="dname" data-i18n="day.mon">Maandag</div><div class="dwhere"><div class="places">Groot Zemst</div><div class="dtime">14:00 – 22:00</div></div></div>
+      <div class="day"><div class="dname" data-i18n="day.tue">Dinsdag</div><div class="dwhere"><div class="places">Groot Zemst · Steenokkerzeel · Zaventem</div><div class="dtime">14:00 – 22:00</div></div></div>
+      <div class="day"><div class="dname" data-i18n="day.wed">Woensdag</div><div class="dwhere"><div class="places">Grimbergen · Vilvoorde · Machelen · Diegem</div><div class="dtime">16:00 – 22:00</div></div></div>
+      <div class="day"><div class="dname" data-i18n="day.thu">Donderdag</div><div class="dwhere"><div class="places" data-i18n="afspraak.thu.place">Groepspraktijk Basili-K-Santé</div><div class="dtime">13:00 – 19:00</div></div></div>
+      <div class="day"><div class="dname" data-i18n="day.fri">Vrijdag</div><div class="dwhere"><div class="places">Asse · Opwijk · Lebbeke · Merchtem · Groot Dilbeek</div><div class="dtime">16:00 – 22:00</div></div></div>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="fb">Zen <span class="leaf">&amp;</span> Relax</div>
+    <div class="fmeta"><span data-i18n="footer.tag">Battesti Henri · enkel op afspraak, huisbezoeken in Vlaams-Brabant</span><br><a href="mailto:info@battesti.eu">info@battesti.eu</a> · <a href="tel:+32477507341">+32 477 50 73 41</a></div>
+  </div>
+</footer>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

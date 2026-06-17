@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soorten behandelingen — Zen and Relax</title>
+<meta name="description" content="Gespecialiseerde voetverzorging, voetreflexologie, cupping therapy en ontspanningsmassage — bij jou thuis door Zen and Relax.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .page{padding:150px 7vw 30px;max-width:1180px;margin:0 auto}
+  .phead{max-width:680px;margin-bottom:70px}
+  .phead h1{font-size:clamp(40px,6.5vw,82px);color:var(--moss);margin:6px 0 22px}
+  .phead h1 em{font-style:italic;color:var(--sage-deep)}
+  .feat{display:grid;grid-template-columns:1fr 1fr;gap:62px;align-items:center;margin-bottom:96px}
+  @media(max-width:860px){.feat{grid-template-columns:1fr;gap:34px}}
+  .blobimg{position:relative;border-radius:62% 38% 55% 45%/48% 52% 48% 52%;overflow:hidden;box-shadow:0 30px 70px rgba(59,70,58,.16);aspect-ratio:1/.9;animation:morph 16s ease-in-out infinite}
+  .blobimg img{width:100%;height:100%;object-fit:cover}
+  @keyframes morph{0%,100%{border-radius:62% 38% 55% 45%/48% 52% 48% 52%}50%{border-radius:42% 58% 42% 58%/55% 42% 58% 45%}}
+  .ft .tnum{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:28px;color:var(--sage);display:block;margin-bottom:6px}
+  .ft h2{font-size:clamp(30px,4vw,46px);color:var(--moss);margin-bottom:16px;line-height:1.05}
+  .ft p{color:var(--muted);margin-bottom:20px;max-width:520px}
+  .tlist{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:24px}
+  .tlist li{display:flex;align-items:flex-start;gap:13px;color:var(--ink);font-weight:500;line-height:1.4}
+  .tlist li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--sage-soft);color:var(--sage-deep);font-size:12px;font-weight:800;display:grid;place-items:center;margin-top:2px}
+  .pricetag{display:inline-flex;align-items:baseline;gap:10px;font-family:"Cormorant Garamond",serif;font-size:24px;color:var(--moss)}
+  .pricetag b{color:var(--sage-deep)}
+  .pricetag .dur{font-family:"Mulish";font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+  .ghead{text-align:center;margin-bottom:40px}
+  .ghead h2{font-size:clamp(28px,4vw,46px);color:var(--moss)}
+  .ghead h2 em{font-style:italic;color:var(--sage-deep)}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-bottom:40px}
+  @media(max-width:760px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--paper-2);border:1px solid var(--line);border-radius:24px;padding:34px;transition:.35s var(--ease)}
+  .card:hover{transform:translateY(-6px);box-shadow:0 26px 56px rgba(59,70,58,.12);border-color:var(--sage-soft)}
+  .card .ci{width:60px;height:60px;border-radius:50%;background:radial-gradient(circle at 38% 32%,#eaf3e0,var(--sage-2) 70%);display:grid;place-items:center;font-size:26px;margin-bottom:18px}
+  .card h3{font-size:28px;color:var(--moss);margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px;margin-bottom:18px}
+  .card .cprice{display:flex;gap:18px;padding-top:16px;border-top:1px solid var(--line);font-family:"Cormorant Garamond",serif;font-size:20px;color:var(--moss)}
+  .card .cprice span b{color:var(--sage-deep)}
+  .card .cprice .dur{font-family:"Mulish";font-size:12px;color:var(--muted);display:block;letter-spacing:.5px}
+</style>
+</head>
+<body>
+<div class="blobs"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+
+<nav class="nav">
+  <a href="index.html" class="brand">Zen <span class="leaf">&amp;</span> Relax</a>
+  <div class="links">
+    <a href="index.html" class="lnk" data-i18n="nav.home">Home</a>
+    <a href="soorten.html" class="lnk active" data-i18n="nav.soorten">Soorten</a>
+    <a href="prijzen.html" class="lnk" data-i18n="nav.prijzen">Prijzen aan huis</a>
+    <a href="afspraak.html" class="lnk" data-i18n="nav.afspraak">Afspraak</a>
+    <a href="bio.html" class="lnk" data-i18n="nav.bio">Bio</a>
+    <a href="workshops.html" class="lnk" data-i18n="nav.workshops">Workshops</a>
+  </div>
+</nav>
+
+<main class="shell page">
+  <header class="phead">
+    <div class="eyebrow rv" data-i18n="soorten.eye">Soorten</div>
+    <h1 class="rv" data-i18n="soorten.h1">Behandelingen op maat<br>van <em>jouw lichaam</em></h1>
+    <p class="lead rv" data-i18n="soorten.lead">Van gespecialiseerde voetverzorging tot een diepe ontspanningsmassage — telkens met persoonlijke aandacht, bij jou thuis.</p>
+  </header>
+
+  <section class="feat rv">
+    <div class="blobimg"><img src="img/foto1.png" alt="Gespecialiseerde voetverzorging aan huis"></div>
+    <div class="ft">
+      <span class="tnum" data-i18n="soorten.feat.kicker">Gespecialiseerde voetverzorging</span>
+      <h2 data-i18n="soorten.feat.title">Medische pedicure</h2>
+      <p data-i18n="soorten.feat.p">Lukt het niet om je nagels zelf te knippen — door fysieke beperkingen, een operatie, …? Dan is deze behandeling er net voor jou.</p>
+      <ul class="tlist">
+        <li data-i18n="soorten.feat.li1">Desinfecteren van de voeten</li>
+        <li data-i18n="soorten.feat.li2">Teennagels knippen &amp; de nagelomgeving proper maken</li>
+        <li data-i18n="soorten.feat.li3">Verwijderen van eelt, eeltpitten, likdoorns en andere voetaandoeningen</li>
+        <li data-i18n="soorten.feat.li4">Aanbrengen van een vochtinbrengende voetcrème</li>
+      </ul>
+      <p style="font-size:14px" data-i18n="soorten.feat.advice">Advies: om de 6 à 8 weken. Ook zonder klachten is het verstandig én ontspannend.</p>
+      <div class="pricetag"><span class="dur" data-i18n="soorten.feat.dur">45 min</span> <b>€45</b></div>
+    </div>
+  </section>
+
+  <div class="ghead rv">
+    <h2 data-i18n="soorten.gtitle">En verder voor <em>lichaam &amp; geest</em></h2>
+  </div>
+  <section class="cards">
+    <div class="card rv d1">
+      <div class="ci">🦶</div>
+      <h3 data-i18n="soorten.c1.title">Voetreflexologie</h3>
+      <p data-i18n="soorten.c1.p">Het vrijmaken van geblokkeerde energiebanen. Je zelfherstellend vermogen wordt gestimuleerd en het verstoorde evenwicht hersteld.</p>
+      <div class="cprice"><span><b>€65</b><span class="dur">60 min</span></span><span><b>€95</b><span class="dur">90 min</span></span></div>
+    </div>
+    <div class="card rv d2">
+      <div class="ci">🫙</div>
+      <h3 data-i18n="soorten.c2.title">Cupping therapy</h3>
+      <p data-i18n="soorten.c2.p">Een eeuwenoude therapie met vacuümkopjes die spieren en huid diep ontspannen, de doorbloeding stimuleren en afvalstoffen helpen afvoeren.</p>
+      <div class="cprice"><span><b>€65</b><span class="dur">60 min</span></span><span><b>€95</b><span class="dur">90 min</span></span></div>
+    </div>
+    <div class="card rv d1">
+      <div class="ci">💆</div>
+      <h3 data-i18n="soorten.c3.title">Relax massage</h3>
+      <p data-i18n="soorten.c3.p">Een zachte, rustgevende Zweedse massage die het hele lichaam ontspant — met vloeiende strijkingen, knedingen en lichte druk.</p>
+      <div class="cprice"><span><b>€65</b><span class="dur">60 min</span></span><span><b>€95</b><span class="dur">90 min</span></span></div>
+    </div>
+    <div class="card rv d2">
+      <div class="ci">🌿</div>
+      <h3 data-i18n="soorten.c4.title">Kleine behandeling</h3>
+      <p data-i18n="soorten.c4.p">Een korte, gerichte behandeling tussendoor — wanneer je even bijwerk of verzorging nodig hebt.</p>
+      <div class="cprice"><span><b>€30</b><span class="dur">15 min</span></span></div>
+    </div>
+  </section>
+
+  <div style="text-align:center" class="rv"><a href="afspraak.html" class="btn btn-sage" data-i18n="cta.afspraak">Maak een afspraak →</a></div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="fb">Zen <span class="leaf">&amp;</span> Relax</div>
+    <div class="fmeta"><span data-i18n="footer.tag">Battesti Henri · enkel op afspraak, huisbezoeken in Vlaams-Brabant</span><br><a href="mailto:info@battesti.eu">info@battesti.eu</a> · <a href="tel:+32477507341">+32 477 50 73 41</a></div>
+  </div>
+</footer>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
